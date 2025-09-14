@@ -1,0 +1,17 @@
+G1,G2,sluicegate
+G2,G3,sluicegate
+G3,G4,sluicegate
+G4,G5,sluicegate
+G5,G6,sluicegate
+G6,Clean1,sluicegate
+Clean1,Clean2,sluicegate
+Clean2,Clean3,sluicegate
+Clean3,Clean4,sluicegate
+Clean4,Clean5,sluicegate
+Clean5,Clean6,sluicegate
+Clean6,Outdoor1,sluicegate
+Outdoor1,Outdoor2,sluicegate
+Outdoor2,Outdoor3,sluicegate
+Outdoor3,Outdoor4,sluicegate
+Outdoor4,Outdoor5,sluicegate
+Outdoor5,harvester,sluicegate

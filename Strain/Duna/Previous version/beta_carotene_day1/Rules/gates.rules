@@ -1,0 +1,62 @@
+Outdoor5_1__harvest,Outdoor5_1__volume > Outdoor5_1__emptyvolume && !Outdoor5_1__transferred
+Outdoor5_2__harvest,Outdoor5_2__volume > Outdoor5_2__emptyvolume && !Outdoor5_2__transferred
+Outdoor5_3__harvest,Outdoor5_3__volume > Outdoor5_3__emptyvolume && !Outdoor5_3__transferred
+Outdoor5_4__harvest,Outdoor5_4__volume > Outdoor5_4__emptyvolume && !Outdoor5_4__transferred
+Outdoor5_5__harvest,Outdoor5_5__volume > Outdoor5_5__emptyvolume && !Outdoor5_5__transferred
+Outdoor5_6__harvest,Outdoor5_6__volume > Outdoor5_6__emptyvolume && !Outdoor5_6__transferred
+Outdoor5_7__harvest,Outdoor5_7__volume > Outdoor5_7__emptyvolume && !Outdoor5_7__transferred
+Outdoor5_8__harvest,Outdoor5_8__volume > Outdoor5_8__emptyvolume && !Outdoor5_8__transferred
+Outdoor5_9__harvest,Outdoor5_9__volume > Outdoor5_9__emptyvolume && !Outdoor5_9__transferred
+Outdoor5_10__harvest,Outdoor5_10__volume > Outdoor5_10__emptyvolume && !Outdoor5_10__transferred
+Outdoor5_11__harvest,Outdoor5_11__volume > Outdoor5_11__emptyvolume && !Outdoor5_11__transferred
+Outdoor5_12__harvest,Outdoor5_12__volume > Outdoor5_12__emptyvolume && !Outdoor5_12__transferred
+Outdoor5_13__harvest,Outdoor5_13__volume > Outdoor5_13__emptyvolume && !Outdoor5_13__transferred
+Outdoor5_14__harvest,Outdoor5_14__volume > Outdoor5_14__emptyvolume && !Outdoor5_14__transferred
+Outdoor5_15__harvest,Outdoor5_15__volume > Outdoor5_15__emptyvolume && !Outdoor5_15__transferred
+Outdoor5_16__harvest,Outdoor5_16__volume > Outdoor5_16__emptyvolume && !Outdoor5_16__transferred
+Outdoor4_1__Outdoor5_1,Outdoor4_1__volume > Outdoor4_1__emptyvolume && !Outdoor4_1__transferred && Outdoor5_1__transferred
+Outdoor4_2__Outdoor5_3,Outdoor4_2__volume > Outdoor4_2__emptyvolume && !Outdoor4_2__transferred && Outdoor5_3__transferred
+Outdoor4_3__Outdoor5_5,Outdoor4_3__volume > Outdoor4_3__emptyvolume && !Outdoor4_3__transferred && Outdoor5_5__transferred
+Outdoor4_4__Outdoor5_7,Outdoor4_4__volume > Outdoor4_4__emptyvolume && !Outdoor4_4__transferred && Outdoor5_7__transferred
+Outdoor4_5__Outdoor5_9,Outdoor4_5__volume > Outdoor4_5__emptyvolume && !Outdoor4_5__transferred && Outdoor5_9__transferred
+Outdoor4_6__Outdoor5_11,Outdoor4_6__volume > Outdoor4_6__emptyvolume && !Outdoor4_6__transferred && Outdoor5_11__transferred
+Outdoor4_7__Outdoor5_13,Outdoor4_7__volume > Outdoor4_7__emptyvolume && !Outdoor4_7__transferred && Outdoor5_13__transferred
+Outdoor4_8__Outdoor5_15,Outdoor4_8__volume > Outdoor4_8__emptyvolume && !Outdoor4_8__transferred && Outdoor5_15__transferred
+Outdoor3_1__Outdoor4_1,Outdoor3_1__volume > Outdoor3_1__emptyvolume && !Outdoor3_1__transferred && Outdoor4_1__transferred
+Outdoor3_1__Outdoor4_2,Outdoor3_1__volume > Outdoor3_1__emptyvolume && !Outdoor3_1__transferred && Outdoor4_2__transferred
+Outdoor3_2__Outdoor4_3,Outdoor3_2__volume > Outdoor3_2__emptyvolume && !Outdoor3_2__transferred && Outdoor4_3__transferred
+Outdoor3_2__Outdoor4_4,Outdoor3_2__volume > Outdoor3_2__emptyvolume && !Outdoor3_2__transferred && Outdoor4_4__transferred
+Outdoor3_3__Outdoor4_5,Outdoor3_3__volume > Outdoor3_3__emptyvolume && !Outdoor3_3__transferred && Outdoor4_5__transferred && Outdoor4_6__transferred
+Outdoor3_3__Outdoor4_6,Outdoor3_3__volume > Outdoor3_3__emptyvolume && !Outdoor3_3__transferred && Outdoor4_6__transferred && Outdoor4_5__transferred
+Outdoor3_4__Outdoor4_7,Outdoor3_4__volume > Outdoor3_4__emptyvolume && !Outdoor3_4__transferred && Outdoor4_7__transferred
+Outdoor3_4__Outdoor4_8,Outdoor3_4__volume > Outdoor3_4__emptyvolume && !Outdoor3_4__transferred && Outdoor4_8__transferred
+Outdoor2_1__Outdoor3_1,Outdoor2_1__volume > Outdoor2_1__emptyvolume && !Outdoor2_1__transferred && Outdoor3_1__transferred
+Outdoor2_1__Outdoor3_2,Outdoor2_1__volume > Outdoor2_1__emptyvolume && !Outdoor2_1__transferred && Outdoor3_2__transferred
+Outdoor2_2__Outdoor3_3,Outdoor2_2__volume > Outdoor2_2__emptyvolume && !Outdoor2_2__transferred && Outdoor3_3__transferred && Outdoor3_4__transferred
+Outdoor2_2__Outdoor3_4,Outdoor2_2__volume > Outdoor2_2__emptyvolume && !Outdoor2_2__transferred && Outdoor3_4__transferred && Outdoor3_3__transferred
+Outdoor1__Outdoor2_1,Outdoor1__volume > Outdoor1__emptyvolume && !Outdoor1__transferred && Outdoor2_1__transferred && Outdoor2_2__transferred
+Outdoor1__Outdoor2_2,Outdoor1__volume > Outdoor1__emptyvolume && !Outdoor1__transferred && Outdoor2_2__transferred && Outdoor2_1__transferred
+Clean4__Outdoor1,Clean4__volume > Clean4__emptyvolume && !Clean4__transferred && Outdoor1__transferred
+Clean3__Clean4,Clean3__volume > Clean3__emptyvolume && !Clean3__transferred && Clean4__transferred
+Clean2__Clean3,Clean2__volume > Clean2__emptyvolume && !Clean2__transferred && Clean3__transferred
+Clean1__Clean2,Clean1__volume > Clean1__emptyvolume && !Clean1__transferred && Clean2__transferred
+G4__Clean1,G4__volume > G4__emptyvolume && !G4__transferred && Clean1__transferred
+G3__G4,G3__volume > G3__emptyvolume && !G3__transferred && G4__transferred
+G2__G3,G2__volume > G2__emptyvolume && !G2__transferred && G3__transferred
+G1__G2,G1__volume > G1__emptyvolume && !G1__transferred && G2__transferred
+G0__G1,G0__volume > G0__emptyvolume && !G0__transferred && G1__transferred
+Outdoor5_1__Outdoor5_2,Outdoor5_1__transferred && !Outdoor5_1__equalised && !Outdoor5_2__equalised
+Outdoor5_2__Outdoor5_3,Outdoor5_2__transferred && !Outdoor5_2__equalised && !Outdoor5_3__equalised
+Outdoor5_3__Outdoor5_4,Outdoor5_3__transferred && !Outdoor5_3__equalised && !Outdoor5_4__equalised
+Outdoor5_4__Outdoor5_5,Outdoor5_4__transferred && !Outdoor5_4__equalised && !Outdoor5_5__equalised
+Outdoor5_5__Outdoor5_6,Outdoor5_5__transferred && !Outdoor5_5__equalised && !Outdoor5_6__equalised
+Outdoor5_6__Outdoor5_7,Outdoor5_6__transferred && !Outdoor5_6__equalised && !Outdoor5_7__equalised
+Outdoor5_7__Outdoor5_8,Outdoor5_7__transferred && !Outdoor5_7__equalised && !Outdoor5_8__equalised
+Outdoor5_8__Outdoor5_9,Outdoor5_8__transferred && !Outdoor5_8__equalised && !Outdoor5_9__equalised
+Outdoor5_9__Outdoor5_10,true == false
+Outdoor5_10__Outdoor5_11,Outdoor5_10__transferred && !Outdoor5_10__equalised && !Outdoor5_11__equalised
+Outdoor5_11__Outdoor5_12,Outdoor5_11__transferred && !Outdoor5_11__equalised && !Outdoor5_12__equalised
+Outdoor5_12__Outdoor5_13,Outdoor5_12__transferred && !Outdoor5_12__equalised && !Outdoor5_13__equalised
+Outdoor5_13__Outdoor5_14,Outdoor5_13__transferred && !Outdoor5_13__equalised && !Outdoor5_14__equalised
+Outdoor5_14__Outdoor5_15,Outdoor5_14__transferred && !Outdoor5_14__equalised && !Outdoor5_15__equalised
+Outdoor5_15__Outdoor5_16,Outdoor5_15__transferred && !Outdoor5_15__equalised && !Outdoor5_16__equalised

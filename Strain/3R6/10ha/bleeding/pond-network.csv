@@ -1,0 +1,11 @@
+G0,G1,weir
+G1,G2,weir
+G2,G3,weir
+G3,G4,weir
+G4,Clean1,weir
+Clean1,Clean2,weir
+Clean2,Clean3,weir
+Clean3,Outdoor1,weir
+Outdoor1,Outdoor2,weir
+Outdoor2,Outdoor3,weir
+Outdoor3,harvester,sluicegate

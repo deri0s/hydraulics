@@ -1,0 +1,62 @@
+Outdoor5_1__harvest,true==false
+Outdoor5_2__harvest,true==false
+Outdoor5_3__harvest,true==false
+Outdoor5_4__harvest,true==false
+Outdoor5_5__harvest,true==false
+Outdoor5_6__harvest,true==false
+Outdoor5_7__harvest,true==false
+Outdoor5_8__harvest,true==false
+Outdoor5_9__harvest,true==false
+Outdoor5_10__harvest,Outdoor5_10__volume > Outdoor5_10__emptyvolume && !Outdoor5_10__transferred
+Outdoor5_11__harvest,Outdoor5_11__volume > Outdoor5_11__emptyvolume && !Outdoor5_11__transferred
+Outdoor5_12__harvest,Outdoor5_12__volume > Outdoor5_12__emptyvolume && !Outdoor5_12__transferred
+Outdoor5_13__harvest,Outdoor5_13__volume > Outdoor5_13__emptyvolume && !Outdoor5_13__transferred
+Outdoor5_14__harvest,Outdoor5_14__volume > Outdoor5_14__emptyvolume && !Outdoor5_14__transferred
+Outdoor5_15__harvest,Outdoor5_15__volume > Outdoor5_15__emptyvolume && !Outdoor5_15__transferred
+Outdoor5_16__harvest,Outdoor5_16__volume > Outdoor5_16__emptyvolume && !Outdoor5_16__transferred
+Outdoor4_1__Outdoor5_1,true==false
+Outdoor4_2__Outdoor5_3,true==false
+Outdoor4_3__Outdoor5_5,true==false
+Outdoor4_4__Outdoor5_7,true==false
+Outdoor4_5__Outdoor5_9,true==false
+Outdoor4_6__Outdoor5_11,true==false
+Outdoor4_7__Outdoor5_13,true==false
+Outdoor4_8__Outdoor5_15,true==false
+Outdoor3_1__Outdoor4_1,true==false
+Outdoor3_1__Outdoor4_2,true==false
+Outdoor3_2__Outdoor4_3,true==false
+Outdoor3_2__Outdoor4_4,true==false
+Outdoor3_3__Outdoor4_5,true==false
+Outdoor3_3__Outdoor4_6,true==false
+Outdoor3_4__Outdoor4_7,true==false
+Outdoor3_4__Outdoor4_8,true==false
+Outdoor2_1__Outdoor3_1,true==false
+Outdoor2_1__Outdoor3_2,true==false
+Outdoor2_2__Outdoor3_3,true==false
+Outdoor2_2__Outdoor3_4,true==false
+Outdoor1__Outdoor2_1,true==false
+Outdoor1__Outdoor2_2,true==false
+Clean4__Outdoor1,true==false
+Clean3__Clean4,true==false
+Clean2__Clean3,true==false
+Clean1__Clean2,true==false
+G4__Clean1,true==false
+G3__G4,true==false
+G2__G3,true==false
+G1__G2,true==false
+G0__G1,true==false
+Outdoor5_1__Outdoor5_2,true==false
+Outdoor5_2__Outdoor5_3,true==false
+Outdoor5_3__Outdoor5_4,true==false
+Outdoor5_4__Outdoor5_5,true==false
+Outdoor5_5__Outdoor5_6,true==false
+Outdoor5_6__Outdoor5_7,true==false
+Outdoor5_7__Outdoor5_8,true==false
+Outdoor5_8__Outdoor5_9,true==false
+Outdoor5_9__Outdoor5_10,true==false
+Outdoor5_10__Outdoor5_11,true==false
+Outdoor5_11__Outdoor5_12,true==false
+Outdoor5_12__Outdoor5_13,true==false
+Outdoor5_13__Outdoor5_14,true==false
+Outdoor5_14__Outdoor5_15,true==false
+Outdoor5_15__Outdoor5_16,true==false

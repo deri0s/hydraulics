@@ -1,0 +1,40 @@
+Outdoor5_1__dilute,Outdoor5_1__volume < Outdoor5_1__capacity * 0.988
+Outdoor5_2__dilute,Outdoor5_2__volume < Outdoor5_2__capacity * 0.988
+Outdoor5_3__dilute,Outdoor5_3__volume < Outdoor5_3__capacity * 0.988
+Outdoor5_4__dilute,Outdoor5_4__volume < Outdoor5_4__capacity * 0.988
+Outdoor5_5__dilute,Outdoor5_5__volume < Outdoor5_5__capacity * 0.988
+Outdoor5_6__dilute,Outdoor5_6__volume < Outdoor5_6__capacity * 0.988
+Outdoor5_7__dilute,Outdoor5_7__volume < Outdoor5_7__capacity * 0.988
+Outdoor5_8__dilute,Outdoor5_8__volume < Outdoor5_8__capacity * 0.988
+Outdoor5_9__dilute,Outdoor5_9__volume < Outdoor5_9__capacity * 0.988
+Outdoor5_10__dilute,true==false
+Outdoor5_11__dilute,true==false
+Outdoor5_12__dilute,true==false
+Outdoor5_13__dilute,true==false
+Outdoor5_14__dilute,true==false
+Outdoor5_15__dilute,true==false
+Outdoor5_16__dilute,true==false
+Outdoor4_1__dilute,Outdoor4_1__volume < Outdoor4_1__capacity
+Outdoor4_2__dilute,Outdoor4_2__volume < Outdoor4_2__capacity
+Outdoor4_3__dilute,Outdoor4_3__volume < Outdoor4_3__capacity
+Outdoor4_4__dilute,Outdoor4_4__volume < Outdoor4_4__capacity
+Outdoor4_5__dilute,Outdoor4_5__volume < Outdoor4_5__capacity
+Outdoor4_6__dilute,Outdoor4_6__volume < Outdoor4_6__capacity
+Outdoor4_7__dilute,Outdoor4_7__volume < Outdoor4_7__capacity
+Outdoor4_8__dilute,Outdoor4_8__volume < Outdoor4_8__capacity
+Outdoor3_1__dilute,Outdoor3_1__volume < Outdoor3_1__capacity
+Outdoor3_2__dilute,Outdoor3_2__volume < Outdoor3_2__capacity
+Outdoor3_3__dilute,Outdoor3_3__volume < Outdoor3_3__capacity
+Outdoor3_4__dilute,Outdoor3_4__volume < Outdoor3_4__capacity
+Outdoor2_1__dilute,Outdoor2_1__volume < Outdoor2_1__capacity
+Outdoor2_2__dilute,Outdoor2_2__volume < Outdoor2_2__capacity
+Outdoor1__dilute,Outdoor1__volume < Outdoor1__capacity
+Clean4__dilute,Clean4__volume < Clean4__capacity
+Clean3__dilute,Clean3__volume < Clean3__capacity
+Clean2__dilute,Clean2__volume < Clean2__capacity
+Clean1__dilute,Clean1__volume < Clean1__capacity
+G4__dilute,G4__volume < G4__capacity
+G3__dilute,G3__volume < G3__capacity
+G2__dilute,G2__volume < G2__capacity * 0.687
+G1__dilute,G1__volume < G1__capacity * 0.532
+G0__dilute,true == false
